@@ -1,1 +1,2 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+  'Diagnóstico integral y gestión de datos ambientales en unidades productivas'

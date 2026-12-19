@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Cuestionario de diagnóstico, conservación y seguimiento ambiental del suelo.',
       titulo: 'Cuestionario',
       introduccion:
-        '<b>Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b>Objetivo:</b> evaluar el grado de apropiación de los conceptos y procedimientos relacionados con el diagnóstico del suelo, la gestión de datos ambientales, las prácticas de conservación y el seguimiento de tratamientos en unidades productivas agroecológicas.',
       barajarPreguntas: false,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,60 +30,32 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál es la finalidad principal del diagnóstico integral de una unidad productiva?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Documentar los equipos y herramientas para supervisar los inventarios.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Calcular todos sus ingresos y egresos para elaborar un balance global.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
-        },
-        {
-          id: 2,
-          texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Caracterizar sus condiciones e interacciones para orientar decisiones.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Determinar los insumos y proveedores para programar todas las compras.',
               esCorrecta: false,
             },
           ],
@@ -91,29 +63,69 @@ export default {
           mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
-          id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          id: 2,
+          texto:
+            '¿Qué información corresponde específicamente al diagnóstico biofísico?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Los canales comerciales, los precios de venta y la rentabilidad local.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'La disponibilidad de personal, las jornadas y los contratos laborales.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Todos los costos de producción, las deudas y los recursos financieros.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'La calidad del suelo, las fuentes de agua y la biodiversidad presente.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 3,
+          texto:
+            '¿Qué práctica favorece la resiliencia de un agroecosistema ante perturbaciones?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Concentrar toda la producción en una sola especie de gran rendimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Diversificar los cultivos y mantener una cobertura vegetal permanente.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Incrementar los insumos externos como respuesta a esas perturbaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Erradicar la vegetación acompañante de todas las parcelas productivas.',
               esCorrecta: false,
             },
           ],
@@ -123,28 +135,32 @@ export default {
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'En una parcela aparecen pequeños surcos después de lluvias intensas. ¿Qué proceso se identifica?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'La erosión hídrica por arrastre de partículas de la capa superficial.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'La compactación del suelo tras incremento de la densidad del terreno.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'La sodificación del suelo por la acumulación de sodio intercambiable.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'La salinización del suelo por excesiva acumulación de sales solubles.',
               esCorrecta: false,
             },
           ],
@@ -153,28 +169,33 @@ export default {
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué consecuencia se asocia con la pérdida de materia orgánica del suelo?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Mayor actividad microbiana y disponibilidad continua de nutrientes.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Mayor estabilidad estructural y amplia capacidad de almacenar agua.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Menor estabilidad estructural y menor capacidad de retener humedad.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Menor vulnerabilidad del suelo frente a lluvias y sequías extremas.',
               esCorrecta: false,
             },
           ],
@@ -184,28 +205,32 @@ export default {
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
+            '¿Cuál es la característica distintiva de la sodificación del suelo?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'La acumulación de restos orgánicos que incrementa la porosidad.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'El aumento del sodio intercambiable que modifica su estructura.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'La disminución de las lluvias que reduce la humedad disponible.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'El transporte de partículas superficiales por causa del viento en el área.',
               esCorrecta: false,
             },
           ],
@@ -214,30 +239,33 @@ export default {
         },
         {
           id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto: '¿Cómo se construye el índice de calidad del suelo (ICS/SQI)?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Se clasifican los insumos ya aplicados durante el último periodo.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Se ordenan los costos de producción y así se calcula su promedio.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Se contrastan los rendimientos comerciales de distintos cultivos.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Se integran indicadores seleccionados, normalizados y ponderados.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -246,28 +274,32 @@ export default {
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué procedimiento caracteriza la evaluación visual del suelo (VSA-FAO)?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Valorar características del suelo mediante una revisión de campo.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Calcular la rentabilidad a partir de registros contables anuales.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Medir la productividad anual únicamente a partir de las cosechas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Estimar la erosión del suelo con información de mercados locales.',
               esCorrecta: false,
             },
           ],
@@ -277,29 +309,33 @@ export default {
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Para qué se utiliza la ecuación USLE/RUSLE en el diagnóstico del suelo?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Para determinar el contenido total de nutrientes de los cultivos.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Para determinar la cantidad de residuos orgánicos que se generan.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Para medir directamente la diversidad de microorganismos viables.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Para estimar la pérdida media anual de suelo por erosión hídrica.',
+              esCorrecta: true,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
@@ -308,28 +344,32 @@ export default {
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué práctica fortalece la trazabilidad de los datos ambientales registrados?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Agrupar los resultados sin conservar su identificación de origen.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Anotar únicamente los valores finales sin indicar su procedencia.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Registrar fecha, lugar, métodos, unidades y responsable del dato.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Reemplazar los registros históricos cuando aparecen nuevos datos.',
               esCorrecta: false,
             },
           ],
@@ -338,29 +378,32 @@ export default {
         },
         {
           id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
+          texto: '¿En qué consiste la tabulación de variables ecológicas?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'En organizar los datos en matrices según categorías consistentes.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'En modificar los resultados hasta acomodarlos a las expectativas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'En sustituir las mediciones numéricas por opiniones particulares.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'En redactar conclusiones antes de organizar todas las mediciones.',
               esCorrecta: false,
             },
           ],
@@ -370,28 +413,32 @@ export default {
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué debe incluir un hallazgo técnico sustentado en datos ambientales?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'Una interpretación subjetiva que no requiera contrastar cifras.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Una descripción con pruebas, métodos y resultados verificables.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Una recomendación general sin registros que permitan validarla.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Una conclusión breve sin metodología ni referencia al contexto.',
               esCorrecta: false,
             },
           ],
@@ -401,28 +448,32 @@ export default {
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué criterio debe orientar la selección de una estrategia de restauración edáfica?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'La selección del producto ya disponible sin evaluar el terreno.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'La repetición de prácticas anteriores sin verificar resultados.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'El tipo y grado de degradación identificados en el diagnóstico.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'La aplicación de una única técnica en todos los tipos de suelo.',
               esCorrecta: false,
             },
           ],
@@ -432,28 +483,32 @@ export default {
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Cuál es el fundamento de la biofertilización en el manejo del suelo?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto:
+                'Utilizar microorganismos vivos que facilitan la nutrición vegetal.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Retirar los residuos vegetales para disminuir la materia orgánica.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Intensificar la labranza del suelo para desintegrar los agregados.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Aplicar solo sales minerales para eliminar la actividad biológica.',
               esCorrecta: false,
             },
           ],
@@ -463,28 +518,207 @@ export default {
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+            '¿Qué beneficio aportan las coberturas vegetales a la conservación del suelo?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Sustituyen por completo el diagnóstico de las condiciones edáficas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Aumentan la exposición directa del terreno al impacto de la lluvia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Facilitan la pérdida de humedad al dejar todo el suelo descubierto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Protegen la superficie y ayudan a conservar la humedad del terreno.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué manejo corresponde a los envases vacíos de productos agroquímicos?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'Quemarlos en una zona bien aislada al finalizar cada aplicación.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Gestionarlos mediante los procedimientos y programas posconsumo.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Enterrarlos junto con los materiales vegetales de la producción.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Incorporarlos a la pila de compost que usa la unidad productiva.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Qué condiciones son esenciales para desarrollar un proceso de compostaje aeróbico?',
+          imagen: '@/assets/actividad/imagen1.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Ausencia de oxígeno, exceso de agua y mezcla sin control apropiado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Exposición continua al sol y eliminación de microorganismos útiles.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Separación absoluta de materiales secos y húmedos durante el ciclo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Equilibrio de materiales, humedad, temperatura y buena oxigenación.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué función cumple la lombricultura en la gestión de residuos orgánicos?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Transformar la materia orgánica con lombrices para producir humus.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Eliminar sales solubles mediante procesos exclusivamente químicos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Sustituir todas las prácticas de conservación con riego intensivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Convertir residuos plásticos en recursos reutilizables del predio.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué acción corresponde al cumplimiento ambiental en el manejo de vertimientos rurales?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Descartar registros para simplificar el control de los vertimientos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Realizar descargas sin comprobar bien el destino final de las aguas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Revisar las obligaciones y permisos ambientales que sí correspondan.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Sustituir el seguimiento técnico por acuerdos informales del predio.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Cómo se determina si un tratamiento de suelo requiere un ajuste adaptativo?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Se suspenden las evaluaciones cuando se finaliza la aplicación inicial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Se comparan indicadores con las metas y se ajusta según los resultados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Se conserva el procedimiento original sin registrar sus efectos reales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Se modifica la intervención solamente por disponibilidad de materiales.',
               esCorrecta: false,
             },
           ],
